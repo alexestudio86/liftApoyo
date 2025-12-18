@@ -1,7 +1,9 @@
 ---
 const ogDescription = 'Aviso de privacidad Lift Apoyo';
-const ogURL = Astro.site?.toString() ?? "https://lift-donations.web.app";
-const { hideCookies = false } = Astro.props;
+const siteUrl = import.meta.env.PUBLIC_SITE_URL;
+const currentPath = Astro.url.pathname; // Obtiene la ruta actual
+const ogURL = siteUrl + currentPath;
+const { hideCookies = false, title } = Astro.props;
 import CookieBanner from "../components/general/CookieBanner.astro";
 ---
 
@@ -10,19 +12,20 @@ import CookieBanner from "../components/general/CookieBanner.astro";
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta property="og:image" content=`${ogURL}/ogImage.jpg` />
-		<meta property="og:title" content="Lift Donaciones" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="robots" content="noindex, follow">
+		<meta property="og:image" content="/ogImage.jpg" />
+		<meta property="og:title" content={title} />
 		<meta property="og:description" content={ogDescription} />
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content={ogURL} />
 		<meta name="twitter:card" content={ogDescription} />
-		<meta name="twitter:image" content=`${ogURL}/ogImage.jpg` />
+		<meta name="twitter:image" content="/ogImage.jpg" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.min.css" />
 		<link rel="stylesheet" href="https://alexestudio86.github.io/ValCSS/css/valCSS.reset.css" />
 		<link rel="stylesheet" href="/styles/template.css" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Lift Apoyo | Aviso de Privacidad</title>
+		<title>{title}</title>
 		<script>
   			window.dataLayer = window.dataLayer || [];
   			function gtag() { dataLayer.push(arguments); }

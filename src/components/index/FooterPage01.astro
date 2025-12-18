@@ -1,13 +1,66 @@
 <!-- Footer -->
 <footer class="theme-bgColor-01">  
-  <div class="footer container">
-    <div>
-      <a class="link" href="https://www.instagram.com/liftapoyo" target="_blank">
-        <i class="fab fa-instagram hover-opacity fa-2x"></i>
-      </a>
-      <i class="fab fa-facebook disabled hover-opacity fa-2x"></i>
-      <i class="fab fa-tiktok disabled hover-opacity fa-2x"></i>
+  <div class="container">
+    <div class="footer">
+      <div>
+        <ul>
+          <li>
+            <a class="link" href="https://www.instagram.com/liftapoyo" target="_blank">
+              <i class="fab fa-instagram hover-opacity fa-2x"></i>
+            </a>
+          </li>
+          <li>
+            <i class="fab fa-facebook disabled hover-opacity fa-2x"></i>
+          </li>
+          <li>
+            <i class="fab fa-tiktok disabled hover-opacity fa-2x"></i>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <nav>
+          <ul>
+            <li>
+              <a href="/">Inicio</a>
+            </li>
+            <li>
+              <a href="/aviso-cookies">Aviso de Cookies</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </div>
-    <p style="font-size: 12px;">Powered by <a href="https://www.alexestudio86.com" target="_blank">Alex Estudio 86</a></p>
+    <p style="font-size: 12px;text-align: center;">Powered by <a href="https://www.alexestudio86.com" target="_blank">Alex Estudio 86</a></p>
   </div>
 </footer>
+
+<style>
+
+  footer {
+    padding: 8px;
+  }
+
+  div.footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    place-items: center;
+  }
+
+
+  /* Social */
+
+  div.footer > div > ul > li {
+    list-style: none;
+    cursor: pointer;
+    display: inline;
+  }
+
+
+  /* Sitemap*/
+
+  div.footer > div > nav > ul > li {
+    list-style: none;
+    cursor: pointer;
+  }
+
+</style>

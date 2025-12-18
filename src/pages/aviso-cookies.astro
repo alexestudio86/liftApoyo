@@ -3,9 +3,10 @@ import PagesLayout from "../layouts/PagesLayout.astro";
     import NavbarCompact from "../components/general/NavbarCompact.astro";
     import CookiesContent from "../components/general/CookiesContent.astro";
     import FooterPage01 from "../components/index/FooterPage01.astro";
+const titulo = 'Aviso de Cookies | Lift Apoyo';
 ---
 
-<PagesLayout hideCookies={true}>
+<PagesLayout hideCookies={true} title={titulo}>
     <NavbarCompact/>
     <CookiesContent/>
     <FooterPage01/>
