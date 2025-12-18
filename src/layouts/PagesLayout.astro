@@ -14,14 +14,13 @@ const { hideCookies = false, title } = Astro.props;
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
 		<meta name="robots" content="noindex, follow" />
-		<meta property="og:image" content="/ogImage.jpg" />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={ogDescription} />
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content={ogURL} />
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:image" content="/ogImage.jpg" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="twitter:image" content=`${ogURL}/ogImage.jpg` />
+		<link rel="icon" type="image/svg+xml" href=`${ogURL}/favicon.svg` />
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.min.css" />
 		<link rel="stylesheet" href="https://alexestudio86.github.io/ValCSS/css/valCSS.reset.css" />
 		<link rel="stylesheet" href="/styles/template.css" />
