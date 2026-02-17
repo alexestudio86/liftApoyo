@@ -1,12 +1,12 @@
 ---
 import NoHeadLayout from "@/layouts/NoHeadLayout.astro";
-    import NavbarCompact from "@/components/general/NavbarCompact.astro";
-    import CookiesContent from "@/components/general/CookiesContent.astro";
-    import FooterPage01 from "@/components/index/FooterPage01.astro";
+    import NavbarCompact from "@/components/navigation/NavbarCompact/index.astro";
+    import CookiesContent from "@/components/Cookies/CookiesContent.astro";
+    import Footer from "@/components/base/Footer/index.astro";
 ---
 
 <NoHeadLayout hideCookies={true}>
     <NavbarCompact/>
     <CookiesContent/>
-    <FooterPage01/>
+    <Footer/>
 </NoHeadLayout>

@@ -1,9 +1,5 @@
 ---
-import CookieBanner from "../components/general/CookieBanner.astro";
-const ogDescription = 'Aviso de privacidad Lift Apoyo';
-const siteUrl = import.meta.env.PUBLIC_SITE_URL || 'https://www.liftapoyo.mx';;
-const currentPath = Astro.url.pathname; // Obtiene la ruta actual
-const ogURL = new URL(currentPath, siteUrl).href;
+import CookieBanner from "@/components/Cookies/CookieBanner.astro";
 const { hideCookies = false, title } = Astro.props;
 ---
 
