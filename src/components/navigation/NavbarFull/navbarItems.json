@@ -1,0 +1,19 @@
+[
+    {
+        "link": "Inicio",
+        "url":  "#home",
+        "icon": "fas fa-home d-sm-block"
+    },{
+        "link": "Quienes somos?",
+        "url":  "#whoAre",
+        "icon": "fas fa-users d-sm-block"
+    },{
+        "link": "Con tu ayuda",
+        "url":  "#help",
+        "icon": "fas fa-heart d-sm-block"
+    },{
+        "link": "Dona aquí",
+        "url":  "#here",
+        "icon": "fas fa-hand-holding-usd d-sm-block"
+    }
+]

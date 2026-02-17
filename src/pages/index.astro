@@ -1,23 +1,23 @@
 ---
-import GeneralLayout from '../layouts/GeneralLayout.astro';
-	import NavbarPage01 from '../components/index/NavbarPage01.astro';
-	import HeaderPage01 from '../components/index/HeaderPage01.astro';
-	import Grid01Page01 from '../components/index/Grid01Page01.astro';
-	import Grid02Page01 from '../components/index/Grid02Page01.astro';
-	import Grid03Page01 from '../components/index/Grid03Page01.astro';
-	import FooterPage01 from '../components/index/FooterPage01.astro';
+import GeneralLayout from '@/layouts/GeneralLayout.astro';
+	import NavbarFull from '@/components/navigation/NavbarFull/index.astro';
+	import HeaderHomepage from '@/components/homepage/HeaderHomepage.astro';
+	import Grid01Homepage from '@/components/homepage/Grid01Homepage.astro';
+	import Grid02Homepage from '@/components/homepage/Grid02Homepage.astro';
+	import Grid03Homepage from '@/components/homepage/Grid03Homepage.astro';
+	import Footer from '@/components/base/Footer/index.astro';
 const titulo = 'Lift Apoyo';
 ---
 
 <GeneralLayout title={titulo}>
 	<header class="theme-bgColor-01">
-		<NavbarPage01 />
-		<HeaderPage01 />
+		<NavbarFull />
+		<HeaderHomepage />
 	</header>
 	<main>
-		<Grid01Page01 />
-		<Grid02Page01 />
-		<Grid03Page01 />
+		<Grid01Homepage />
+		<Grid02Homepage />
+		<Grid03Homepage />
 	</main>
-	<FooterPage01 />
+	<Footer />
 </GeneralLayout>

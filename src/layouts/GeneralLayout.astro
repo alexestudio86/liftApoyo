@@ -1,37 +1,22 @@
 ---
-const ogDescription = 'Lift Apoyo es un proyecto altruista de ayuda x donaciones para la familias que necesitan apoyo';
-const ogURL = new URL(Astro.url, Astro.site);
+import CookieBanner from "@/components/Cookies/CookieBanner.astro";
+import Head from "@/components/base/Head/index.astro";
+const siteTitle = 'Lift Apoyo'
+const siteDesc = 'Lift Apoyo es un proyecto altruista de ayuda x donaciones para la familias que necesitan apoyo';
 const { hideCookies = false, title } = Astro.props;
-import CookieBanner from "../components/general/CookieBanner.astro";
 ---
 
 <!doctype html>
 <html lang="es">
 	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="generator" content={Astro.generator} />
-		<meta name="msvalidate.01" content="CA80AE4B9621D679DB963B60C0A0A62A" />
-		<meta property="og:image" content=`${ogURL}ogImage.jpg` />
-		<meta property="og:title" content={title} />
-		<meta property="og:description" content={ogDescription} />
-		<meta property="og:type" content="website" />
-		<meta property="og:url" content={ogURL.href} />
-		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:image" content=`${ogURL}ogImage.jpg` />
-		<link rel="icon" type="image/svg+xml" href=`${ogURL}favicon.svg` />
-		<link rel="canonical" href={ogURL} />
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.min.css" />
-		<link rel="stylesheet" href="https://alexestudio86.github.io/ValCSS/css/valCSS.reset.css" />
-		<link rel="stylesheet" href="/styles/template.css" />
-		<title>{title}</title>
+		<Head title={siteTitle} description={siteDesc}/>
 		<!-- Google Tag Manager -->
 		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-WX4X9SKG');</script>
-<!-- End Google Tag Manager -->
+		<!-- End Google Tag Manager -->
 	</head>
 	<body>
 		<!-- Google Tag Manager (noscript) -->
@@ -42,21 +27,3 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		{!hideCookies && <CookieBanner />}
 	</body>
 </html>
-
-<script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-    	"name": "Lift Apoyo",
-        "url": "https://liftapoyo.mx/",
-        "description": "Iniciativa solidaria para apoyar a familias en momentos difíciles.",
-        "publisher": {
-            "@type": "Organization",
-            "name": "Lift Apoyo",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://liftapoyo.mx/favicon.svg" // Reemplaza con tu logo real
-            }
-        }
-    }
-</script>

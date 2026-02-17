@@ -1,0 +1,12 @@
+[
+    {
+        "item":             "Inicio",
+        "url":              "/"
+    },{
+        "item":             "Proyectos",
+        "url":              "/proyectos"
+    },{
+        "item":             "Aviso de Cookies",
+        "url":              "/aviso-cookies"
+    }
+]

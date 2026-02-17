@@ -1,0 +1,15 @@
+---
+import GeneralLayout from '@/layouts/GeneralLayout.astro';
+	import NavbarCompact from '@/components/navigation/NavbarCompact/index.astro';
+	import Grid01Proyectos from '@/components/proyectos/Grid01Proyectos.astro';
+	import Footer from '@/components/base/Footer/index.astro';
+const titulo = 'Proyectos | Lift Apoyo';
+---
+
+<GeneralLayout title={titulo}>
+	<NavbarCompact />
+	<main>
+		<Grid01Proyectos />
+	</main>
+	<Footer />
+</GeneralLayout>
